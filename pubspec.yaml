@@ -1,0 +1,50 @@
+name: uni
+description: "MUSTER University Graduation Project App."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  
+  # ================= NETWORK & DATA =================
+  http: ^1.2.0
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.2.2
+  collection: ^1.18.0
+
+  # ================= SECURITY & AUTH =================
+  local_auth: ^2.1.6
+
+  # ================= MEDIA & FILES =================
+  image_picker: ^1.0.4
+
+  # ================= AI & MAPS =================
+  google_maps_flutter: ^2.6.0
+  google_generative_ai: ^0.4.7
+  http_parser: ^4.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0 # Updated to latest stable for project quality
+
+flutter:
+  uses-material-design: true
+
+  # ================= ASSETS =================
+  # Ensure these files exist in your project's 'assets' folder
+  assets:
+    - assets/logo.jpeg
+    - assets/MUST.png
+    - assets/DR.jpeg
+    - assets/Batran.jpeg
+    - assets/Bastamy.jpeg
+    - assets/Zeyad.jpeg
+    - assets/Hassan.jpeg
+    - assets/3mera.jpeg
+    - assets/Adham.jpeg
